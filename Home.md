@@ -8,11 +8,13 @@ To Do:
 * Queue by LinkedList
 * Queue by two stacks 
 
-Union Find
-Segment Tree
-Hash
-Hash-heap
-LinkedHashMap
+* Union Find
+* Segment Tree
+* Hash
+* Hash-heap
+* LinkedHashMap
+* Concurrent HashMap
 
-Topology Sort
-Top k
+* Topology Sort
+* Top k
+* Swipe and sweep
